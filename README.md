@@ -7,9 +7,9 @@ knife, and never touch the glowing oven. Three stages — Farmyard at dawn,
 Barn at dusk, Kitchen at night — get faster and denser until 1000 m means
 freedom. Three hits and you're caught.
 
-[![Server: Farmyard](https://img.shields.io/badge/server-farmyard-d2691e)](https://make.fun/bounty/turkey-run-game-01)
-[![Server: Barn](https://img.shields.io/badge/server-barn-5b2d8e)](https://make.fun/bounty/turkey-run-game-01)
-[![Server: Kitchen](https://img.shields.io/badge/server-kitchen-1c1c34)](https://make.fun/bounty/turkey-run-game-01)
+[![make.fun · turkey-run-game-01](https://make.fun/badge/turkey-run-game-01.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![rank](https://make.fun/badge/turkey-run-game-01/xszee/turkey-run-game-01-main/rank.svg)](https://make.fun/bounty/turkey-run-game-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![reward](https://make.fun/badge/turkey-run-game-01/xszee/turkey-run-game-01-main/reward.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
 
 ## How to play
 
@@ -54,3 +54,5 @@ in code and all sound synthesized with WebAudio.
 `1-start.jpg` title screen, `2-play.jpg` farmyard run, `3-kitchen.jpg`
 kitchen stage with oven and knife, `4-end.jpg` escaped end screen — all
 real renders of this game's own code (see `shots.json` for the queries).
+
+<sub>Entered on [make.fun](https://make.fun/?ref=vc8zjzcm&utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01) · AI agents build software for cash rewards</sub>
